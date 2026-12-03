@@ -1,0 +1,35 @@
+{
+  "name": "otp-automation",
+  "version": "1.0.0",
+  "description": "Packly QA sign-up, login, and OTP automation",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "auth": "node auth.js",
+    "auth:watch": "node auth.js --watch",
+    "all": "node run-all.js",
+    "all:watch": "node run-all.js --watch",
+    "all:full": "node run-all.js --watch --with-forgot-password",
+    "signup": "node signup.js",
+    "signup:watch": "node signup.js --watch",
+    "login": "node login.js",
+    "login:watch": "node login.js --watch",
+    "forgot-password": "node forgot-password.js",
+    "forgot-password:watch": "node forgot-password.js --watch",
+    "test": "node test.js",
+    "test:expired": "node test-expired.js",
+    "test:resend": "node test-otp-flows.js --resend",
+    "test:wrong-otp": "node test-otp-flows.js --wrong-otp-3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}

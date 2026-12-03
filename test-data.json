@@ -1,0 +1,6 @@
+{
+  "name": "QA Test User",
+  "email": "packly.qa.test@example.com",
+  "password": "TestPass!2026",
+  "newPassword": "TestPass!2027"
+}
